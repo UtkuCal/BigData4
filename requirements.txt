@@ -1,0 +1,13 @@
+# Core RAG pipeline dependencies (pinned from Python 3.12 .venv)
+docling==2.156.0
+langchain-core==1.9.0
+langchain-text-splitters==1.2.0
+langchain-chroma==1.2.0
+langchain-ollama==1.2.0
+chromadb==1.5.9
+
+# Web API & HTTP client
+fastapi==0.165.1
+uvicorn==0.55.0
+pydantic==2.14.4
+requests==2.34.2

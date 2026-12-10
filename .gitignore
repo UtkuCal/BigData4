@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+
+# Python cache & tests
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Generated artifacts & local vector DB
+chroma_db/
+output/
+
+# Local agent memory (personal course workflow notes)
+AGENTS.md
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
